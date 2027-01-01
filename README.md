@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Aryansh Mishra
 
-### AI & Full Stack Developer | Problem Solver | Technology Enthusiast
+### AI Innovator | Full Stack Developer | Problem Solver | Technology Enthusiast
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Intelligent+Solutions;Exploring+AI+%26+Machine+Learning;Developing+Full+Stack+Applications;Turning+Ideas+Into+Reality" alt="Typing SVG" />
