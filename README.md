@@ -26,7 +26,7 @@
 - 🌱 Exploring **System Design, Design Patterns & AI**
 - 💻 Interested in **Full Stack Development and Artificial Intelligence**
 - 🧠 Building projects that solve real-world problems.
-- 📚 I enjoy reading non-fiction books (our little secret!).
+- 📚 I enjoy reading non-fiction books (mine little secret!).
 - 🎯 Constantly learning, experimenting and improving my development skills.
 
 ---
