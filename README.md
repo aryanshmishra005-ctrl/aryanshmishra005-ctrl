@@ -48,12 +48,31 @@
 
 ### 💻 Most Used Languages
 
-<a href="https://www.python.org" target="_blank" rel="noreferrer">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg"
-       alt="python"
-       width="40"
-       height="40"/>
-</a>
+<p align="center">
+  <a href="https://www.w3.org/html/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
+         alt="HTML5" width="55" height="55"/>
+  </a>
+  <br/><br/>
+
+  <a href="https://www.w3.org/Style/CSS/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
+         alt="CSS3" width="55" height="55"/>
+  </a>
+  <br/><br/>
+
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+         alt="JavaScript" width="55" height="55"/>
+  </a>
+  <br/><br/>
+
+  <a href="https://www.python.org/" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg"
+         alt="Python" width="55" height="55"/>
+  </a>
+</p>
+
 
 ### 📈 Contribution Activity
 
