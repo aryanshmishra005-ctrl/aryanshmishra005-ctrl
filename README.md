@@ -57,28 +57,6 @@
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=aryanshmishra005-ctrl&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
-
-### 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aryanshmishra005-ctrl&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
-</p>
-
----
-
-## 🌟 Featured Projects
-
-<!-- Replace the repository names below with your actual public repository names. -->
-
-<p align="center">
-  <a href="https://github.com/aryanshmishra005-ctrl">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanshmishra005-ctrl&repo=YOUR_PROJECT_REPO_1&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/aryanshmishra005-ctrl">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=aryanshmishra005-ctrl&repo=YOUR_PROJECT_REPO_2&theme=tokyonight&hide_border=true" />
-  </a>
-</p>
-
 ---
 
 ## 🤝 Connect With Me
