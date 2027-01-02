@@ -49,7 +49,7 @@
 ### 💻 Most Used Languages
 
 <p align="center">
-  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanshmishra005-ctrl&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img width="50%" src="[https://github-readme-stats.vercel.app/api/top-langs](https://icon-icons.com/icon/python-logo/168886)/?username=aryanshmishra005-ctrl&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 ### 📈 Contribution Activity
