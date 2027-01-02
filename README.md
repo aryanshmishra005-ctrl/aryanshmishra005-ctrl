@@ -48,9 +48,12 @@
 
 ### 💻 Most Used Languages
 
-<p align="center">
-  <img width="50%" src="[https://github-readme-stats.vercel.app/api/top-langs](https://icon-icons.com/icon/python-logo/168886)/?username=aryanshmishra005-ctrl&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
+<a href="https://www.python.org" target="_blank" rel="noreferrer">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg"
+       alt="python"
+       width="40"
+       height="40"/>
+</a>
 
 ### 📈 Contribution Activity
 
