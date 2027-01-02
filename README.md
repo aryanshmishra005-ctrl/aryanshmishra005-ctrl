@@ -1,3 +1,4 @@
+
 # 👋 Hi, I'm Aryansh Mishra
 
 ### AI Innovator | Full Stack Developer | Problem Solver | Technology Enthusiast
@@ -18,7 +19,7 @@
   </a>
 </p>
 
----
+<hr size="3"/>
 
 ## 🚀 About Me
 
@@ -29,7 +30,7 @@
 - 📚 I enjoy reading non-fiction books (mine little secret!).
 - 🎯 Constantly learning, experimenting and improving my development skills.
 
----
+<hr size="3"/>
 
 ## 🛠️ Languages & Technologies
 
@@ -37,7 +38,7 @@
   <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,react,nodejs,express,mongodb,mysql,git,github,docker,aws,figma,blender,dotnet&perline=9" />
 </p>
 
----
+<hr size="3"/>
 
 ## 📊 GitHub Analytics
 
@@ -45,6 +46,8 @@
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=aryanshmishra005-ctrl&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
   <img width="49%" src="https://streak-stats.demolab.com?user=aryanshmishra005-ctrl&theme=tokyonight&hide_border=true" />
 </p>
+
+<hr size="3"/>
 
 ### 💻 Most Used Languages
 
@@ -66,14 +69,15 @@
   </a>
 </p>
 
-
+<hr size="3"/>
 
 ### 📈 Contribution Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=aryanshmishra005-ctrl&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
----
+
+<hr size="3"/>
 
 ## 🤝 Connect With Me
 
@@ -88,6 +92,8 @@
     <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
+
+<hr size="3"/>
 
 <p align="center">
   <b>💡 Learn. Build. Experiment. Repeat.</b>
